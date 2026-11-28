@@ -1,0 +1,16 @@
+class_id,class_name,trainer_name,day_of_week,start_time,duration_min,room,capacity
+1,Morning Yoga,Ana Reyes,Monday,06:30,60,Studio A,20
+2,Power Lifting,carlo mendoza ,Monday,18:00,60,Weights Room,12
+3,Mat Pilates,Grace Lim,Tuesday,07:00,50,Studio A,15
+4,Boxing Basics,Ramon Castillo,Tuesday,19:00,60,Studio B,16
+5,Spin Express,Bea Torres,Wednesday,06:00,45,Spin Room,18
+6,HIIT Burn,Jonas Villanueva,Wednesday,18:30,45,Studio B,20
+7,Dance Cardio,chloé dubois,Thursday,18:00,60,Studio A,25
+8,CrossFit WOD,Miguel Aquino,Thursday,19:00,60,Weights Room,14
+9,Yoga Flow,Ana Reyes,Friday,18:00,60,Studio A,20
+10,Spin Endurance,Bea Torres,Saturday,08:00,60,Spin Room,18
+11,Strength Circuit, CARLO MENDOZA,Saturday,10:00,60,Weights Room,12
+12,Sunday Stretch,Grace Lim,Sunday,09:00,45,Studio A,20
+13,Boxing Conditioning,Ramon Castillo,Friday,19:00,60,Studio B,16
+14,HIIT Express,Jonas Villanueva,Monday,12:00,30,Studio B,20
+15,Latin Dance,Chloé Dubois,Saturday,17:00,60,Studio A,25

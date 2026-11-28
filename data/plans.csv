@@ -1,0 +1,6 @@
+plan_code,plan_name,price,duration_months
+P01,Basic Monthly,1200,1
+P02,Premium Monthly,2500,1
+P03,Student Monthly,900,1
+P04,Quarterly,3300,3
+P05,Annual,12000,12

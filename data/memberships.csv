@@ -1,0 +1,677 @@
+membership_id,member_code,member_name,plan_name,plan_price,start_date,end_date,status
+1001,M0001,Carlo Bautista,Quarterly,3300,2025-06-01,2025-08-31,expired
+1002,M0001,Carlo Bautista,Quarterly,3300,2025-09-02,2025-12-01,expired
+1003,M0001,Carlo Bautista,Quarterly,3300,2025-12-06,2026-03-05,expired
+1004,M0001,Carlo Bautista,Quarterly,3300,2026-03-06,2026-06-05,expired
+1005,M0001,Carlo Bautista,Quarterly,3300,2026-06-06,2026-09-05,Expired
+1006,M0001,Carlo Bautista,Quarterly,3300,2026-09-06,2026-12-05,ACTIVE
+1007,M0002,Gabriel Peña,Basic Monthly,1200,2026-10-11,2026-11-10,EXPIRED
+1008,M0002,Gabriel Peña,Basic Monthly,1200,2026-11-11,2026-12-10,ACTIVE
+1009,M0003,Carlo Ramos,Annual,12000,2025-06-04,2026-06-03,expired
+1010,M0004,Paul Lim,Premium Monthly,2500,2025-06-12,2025-07-11,expired
+1011,M0004,Paul Lim,Premium Monthly,2500,2025-07-12,2025-08-11,EXPIRED
+1012,M0004,Paul Lim,Premium Monthly,2500,2025-08-22,2025-09-21,expired
+1013,M0004,Paul Lim,Premium Monthly,2500,2025-09-23,2025-10-22,Expired
+1014,M0004,Paul Lim,Premium Monthly,2500,2025-10-24,2025-11-23,Expired
+1015,M0004,Paul Lim,Premium Monthly,2500,2025-11-24,2025-12-23,Expired
+1016,M0004,Paul Lim,Student Monthly,900,2025-12-24,2026-01-23,expired
+1017,M0004,Paul Lim,Annual,12000,2026-02-02,2027-02-01,Active
+1018,M0005,Liza Gomez,Quarterly,3300,2025-06-05,2025-09-04,expired
+1019,M0005,Liza Gomez,Quarterly,3300,2025-09-05,2025-12-04,Expired
+1020,M0005,Liza Gomez,Quarterly,3300,2025-12-05,2026-03-04,Expired
+1021,M0005,Liza Gomez,Annual,12000,2026-03-13,2027-03-12,ACTIVE
+1022,M0006,Gabriel Ramos,Basic Monthly,1200,2026-01-29,2026-02-27,Expired
+1023,M0006,Gabriel Ramos,Basic Monthly,1200,2026-02-28,2026-03-27,Expired
+1024,M0006,Gabriel Ramos,Student Monthly,900,2026-03-28,2026-04-27,EXPIRED
+1025,M0006,Gabriel Ramos,Student Monthly,900,2026-05-06,2026-06-05,Expired
+1026,M0006,Gabriel Ramos,Student Monthly,900,2026-06-06,2026-07-05,Expired
+1027,M0006,Gabriel Ramos,Student Monthly,900,2026-07-06,2026-08-05,expired
+1028,M0006,Gabriel Ramos,Student Monthly,900,2026-08-08,2026-09-07,expired
+1029,M0006,Gabriel Ramos,Student Monthly,900,2026-09-08,2026-10-07,Expired
+1030,M0006,Gabriel Ramos,Student Monthly,900,2026-10-08,2026-11-07,expired
+1031,M0006,Gabriel Ramos,Student Monthly,900,2026-11-08,2026-12-07,ACTIVE
+1032,M0007,Hannah Domingo,Student Monthly,900,2026-10-23,2026-11-22,expired
+1033,M0007,Hannah Domingo,Student Monthly,900,2026-11-23,2026-12-22,ACTIVE
+1034,M0008,Hannah Flores,Quarterly,3300,2026-05-13,2026-08-12,EXPIRED
+1035,M0008,Hannah Flores,Quarterly,3300,2026-08-13,2026-11-12,Expired
+1036,M0008,Hannah Flores,Quarterly,3300,2026-11-13,2027-02-12,active
+1037,M0009,Gabriel Dubois,Student Monthly,900,2025-06-14,2025-07-13,Expired
+1038,M0009,Gabriel Dubois,Student Monthly,900,2025-07-14,2025-08-13,EXPIRED
+1039,M0009,Gabriel Dubois,Student Monthly,900,2025-08-24,2025-09-23,Expired
+1040,M0009,Gabriel Dubois,Student Monthly,900,2025-09-24,2025-10-23,expired
+1041,M0010,Tess Mendoza,Annual,12000,2025-06-09,2026-06-08,EXPIRED
+1042,M0010,Tess Mendoza,Annual,12000,2026-06-09,2027-06-08,Active
+1043,M0011,Jonas Rivera,Basic Monthly,1200,2025-06-03,2025-07-02,EXPIRED
+1044,M0011,Jonas Rivera,Basic Monthly,1200,2025-07-13,2025-08-12,expired
+1045,M0011,Jonas Rivera,Basic Monthly,1200,2025-08-13,2025-09-12,EXPIRED
+1046,M0011,Jonas Rivera,Basic Monthly,1200,2025-09-13,2025-10-12,EXPIRED
+1047,M0011,Jonas Rivera,Basic Monthly,1200,2025-10-13,2025-11-12,Expired
+1048,M0011,Jonas Rivera,Basic Monthly,1200,2025-11-13,2025-12-12,Expired
+1049,M0011,Jonas Rivera,Basic Monthly,1200,2025-12-14,2026-01-13,EXPIRED
+1050,M0011,Jonas Rivera,Basic Monthly,1200,2026-01-14,2026-02-13,Expired
+1051,M0012,Rafael Rivera,Premium Monthly,2500,2026-04-04,2026-05-03,EXPIRED
+1052,M0012,Rafael Rivera,Premium Monthly,2500,2026-05-17,2026-06-16,expired
+1053,M0012,Rafael Rivera,Premium Monthly,2500,2026-06-17,2026-07-16,Expired
+1054,M0013,Maria Muñoz,Basic Monthly,1200,2026-08-05,2026-09-04,Expired
+1055,M0013,Maria Muñoz,Basic Monthly,1200,2026-09-19,2026-10-18,expired
+1056,M0013,Maria Muñoz,Basic Monthly,1200,2026-10-19,2026-11-18,Expired
+1057,M0013,Maria Muñoz,Basic Monthly,1200,2026-11-23,2026-12-22,active
+1058,M0014,Chloé Aquino,Basic Monthly,1200,2026-11-03,2026-12-02,ACTIVE
+1059,M0015,Andrés Bautista,Student Monthly,900,2025-06-04,2025-07-03,Expired
+1060,M0015,Andrés Bautista,Student Monthly,900,2025-07-04,2025-08-03,EXPIRED
+1061,M0015,Andrés Bautista,Student Monthly,900,2025-08-04,2025-09-03,expired
+1062,M0015,Andrés Bautista,Student Monthly,900,2025-09-04,2025-10-03,expired
+1063,M0015,Andrés Bautista,Student Monthly,900,2025-10-04,2025-11-03,expired
+1064,M0015,Andrés Bautista,Student Monthly,900,2025-11-07,2025-12-06,EXPIRED
+1065,M0015,Andrés Bautista,Student Monthly,900,2025-12-07,2026-01-06,Expired
+1066,M0015,Andrés Bautista,Student Monthly,900,2026-01-07,2026-02-06,EXPIRED
+1067,M0015,Andrés Bautista,Premium Monthly,2500,2026-02-16,2026-03-15,EXPIRED
+1068,M0015,Andrés Bautista,Premium Monthly,2500,2026-03-16,2026-04-15,EXPIRED
+1069,M0015,Andrés Bautista,Premium Monthly,2500,2026-04-16,2026-05-15,EXPIRED
+1070,M0015,Andrés Bautista,Premium Monthly,2500,2026-05-16,2026-06-15,Expired
+1071,M0015,Andrés Bautista,Premium Monthly,2500,2026-06-16,2026-07-15,expired
+1072,M0015,Andrés Bautista,Premium Monthly,2500,2026-07-16,2026-08-15,Expired
+1073,M0015,Andrés Bautista,Premium Monthly,2500,2026-08-28,2026-09-27,Expired
+1074,M0015,Andrés Bautista,Premium Monthly,2500,2026-09-28,2026-10-27,Expired
+1075,M0015,Andrés Bautista,Premium Monthly,2500,2026-10-28,2026-11-27,expired
+1076,M0015,Andrés Bautista,Premium Monthly,2500,2026-11-28,2026-12-27,Active
+1077,M0016,Kevin Aquino,Annual,12000,2026-06-05,2027-06-04,ACTIVE
+1078,M0017,Chloé Villanueva,Premium Monthly,2500,2025-06-21,2025-07-20,expired
+1079,M0017,Chloé Villanueva,Premium Monthly,2500,2025-07-21,2025-08-20,EXPIRED
+1080,M0017,Chloé Villanueva,Basic Monthly,1200,2025-08-23,2025-09-22,Expired
+1081,M0017,Chloé Villanueva,Basic Monthly,1200,2025-09-23,2025-10-22,Expired
+1082,M0017,Chloé Villanueva,Basic Monthly,1200,2025-10-26,2025-11-25,Expired
+1083,M0017,Chloé Villanueva,Basic Monthly,1200,2025-12-02,2026-01-01,expired
+1084,M0017,Chloé Villanueva,Basic Monthly,1200,2026-01-02,2026-02-01,Expired
+1085,M0017,Chloé Villanueva,Basic Monthly,1200,2026-02-02,2026-03-01,EXPIRED
+1086,M0017,Chloé Villanueva,Basic Monthly,1200,2026-03-02,2026-04-01,Expired
+1087,M0017,Chloé Villanueva,Basic Monthly,1200,2026-04-02,2026-05-01,expired
+1088,M0017,Chloé Villanueva,Premium Monthly,2500,2026-05-02,2026-06-01,EXPIRED
+1089,M0017,Chloé Villanueva,Quarterly,3300,2026-06-02,2026-09-01,Expired
+1090,M0017,Chloé Villanueva,Quarterly,3300,2026-09-02,2026-12-01,active
+1091,M0018,Paolo Santos,Basic Monthly,1200,2025-06-14,2025-07-13,Expired
+1092,M0018,Paolo Santos,Basic Monthly,1200,2025-07-14,2025-08-13,expired
+1093,M0018,Paolo Santos,Basic Monthly,1200,2025-08-14,2025-09-13,expired
+1094,M0018,Paolo Santos,Basic Monthly,1200,2025-09-14,2025-10-13,expired
+1095,M0018,Paolo Santos,Basic Monthly,1200,2025-10-14,2025-11-13,expired
+1096,M0018,Paolo Santos,Basic Monthly,1200,2025-11-14,2025-12-13,expired
+1097,M0018,Paolo Santos,Premium Monthly,2500,2025-12-19,2026-01-18,EXPIRED
+1098,M0019,Oscar Navarro,Student Monthly,900,2026-01-21,2026-02-20,expired
+1099,M0019,Oscar Navarro,Student Monthly,900,2026-02-21,2026-03-20,Expired
+1100,M0019,Oscar Navarro,Student Monthly,900,2026-03-21,2026-04-20,Expired
+1101,M0019,Oscar Navarro,Student Monthly,900,2026-04-21,2026-05-20,Expired
+1102,M0019,Oscar Navarro,Student Monthly,900,2026-05-29,2026-06-28,expired
+1103,M0019,Oscar Navarro,Student Monthly,900,2026-06-29,2026-07-28,expired
+1104,M0019,Oscar Navarro,Student Monthly,900,2026-08-10,2026-09-09,Expired
+1105,M0019,Oscar Navarro,Student Monthly,900,2026-09-10,2026-10-09,Expired
+1106,M0019,Oscar Navarro,Student Monthly,900,2026-10-19,2026-11-18,EXPIRED
+1107,M0019,Oscar Navarro,Student Monthly,900,2026-11-20,2026-12-19,Active
+1108,M0020,Zoë Peña,Basic Monthly,1200,2026-09-13,2026-10-12,Expired
+1109,M0020,Zoë Peña,Annual,12000,2026-10-13,2027-10-12,active
+1110,M0021,Andrés Reyes,Student Monthly,900,2025-06-02,2025-07-01,Expired
+1111,M0021,Andrés Reyes,Student Monthly,900,2025-07-02,2025-08-01,expired
+1112,M0021,Andrés Reyes,Quarterly,3300,2025-08-02,2025-11-01,EXPIRED
+1113,M0022,Noel Castillo,Quarterly,3300,2025-06-12,2025-09-11,expired
+1114,M0022,Noel Castillo,Quarterly,3300,2025-09-12,2025-12-11,Expired
+1115,M0022,Noel Castillo,Quarterly,3300,2025-12-12,2026-03-11,Expired
+1116,M0022,Noel Castillo,Quarterly,3300,2026-03-18,2026-06-17,EXPIRED
+1117,M0022,Noel Castillo,Quarterly,3300,2026-06-18,2026-09-17,Expired
+1118,M0022,Noel Castillo,Basic Monthly,1200,2026-09-18,2026-10-17,expired
+1119,M0022,Noel Castillo,Basic Monthly,1200,2026-10-18,2026-11-17,Expired
+1120,M0022,Noel Castillo,Basic Monthly,1200,2026-11-23,2026-12-22,Active
+1121,M0023,Ethan Reyes,Basic Monthly,1200,2025-12-16,2026-01-15,EXPIRED
+1122,M0023,Ethan Reyes,Basic Monthly,1200,2026-01-16,2026-02-15,Expired
+1123,M0023,Ethan Reyes,Basic Monthly,1200,2026-02-16,2026-03-15,EXPIRED
+1124,M0023,Ethan Reyes,Basic Monthly,1200,2026-03-16,2026-04-15,expired
+1125,M0023,Ethan Reyes,Basic Monthly,1200,2026-04-16,2026-05-15,expired
+1126,M0023,Ethan Reyes,Basic Monthly,1200,2026-05-16,2026-06-15,expired
+1127,M0023,Ethan Reyes,Basic Monthly,1200,2026-06-27,2026-07-26,expired
+1128,M0023,Ethan Reyes,Basic Monthly,1200,2026-07-27,2026-08-26,EXPIRED
+1129,M0023,Ethan Reyes,Basic Monthly,1200,2026-08-29,2026-09-28,Expired
+1130,M0023,Ethan Reyes,Basic Monthly,1200,2026-09-29,2026-10-28,EXPIRED
+1131,M0023,Ethan Reyes,Basic Monthly,1200,2026-10-29,2026-11-28,EXPIRED
+1132,M0023,Ethan Reyes,Basic Monthly,1200,2026-11-29,2026-12-28,ACTIVE
+1133,M0024,Rafael Torres,Annual,12000,2025-09-16,2026-09-15,Expired
+1134,M0024,Rafael Torres,Annual,12000,2026-09-16,2027-09-15,active
+1135,M0025,Aileen Domingo,Quarterly,3300,2025-06-09,2025-09-08,expired
+1136,M0025,Aileen Domingo,Quarterly,3300,2025-09-19,2025-12-18,Expired
+1137,M0025,Aileen Domingo,Quarterly,3300,2025-12-19,2026-03-18,Expired
+1138,M0025,Aileen Domingo,Quarterly,3300,2026-03-19,2026-06-18,EXPIRED
+1139,M0025,Aileen Domingo,Quarterly,3300,2026-06-19,2026-09-18,Expired
+1140,M0025,Aileen Domingo,Quarterly,3300,2026-09-19,2026-12-18,ACTIVE
+1141,M0026,Patricia Lopez,Quarterly,3300,2026-08-05,2026-11-04,EXPIRED
+1142,M0026,Patricia Lopez,Basic Monthly,1200,2026-11-11,2026-12-10,ACTIVE
+1143,M0027,Lea Castillo,Premium Monthly,2500,2025-06-02,2025-07-01,Expired
+1144,M0027,Lea Castillo,Premium Monthly,2500,2025-07-02,2025-08-01,expired
+1145,M0028,Mark Aquino,Student Monthly,900,2025-06-13,2025-07-12,EXPIRED
+1146,M0028,Mark Aquino,Student Monthly,900,2025-07-13,2025-08-12,expired
+1147,M0028,Mark Aquino,Student Monthly,900,2025-08-21,2025-09-20,Expired
+1148,M0028,Mark Aquino,Student Monthly,900,2025-09-21,2025-10-20,expired
+1149,M0028,Mark Aquino,Student Monthly,900,2025-10-21,2025-11-20,expired
+1150,M0028,Mark Aquino,Student Monthly,900,2025-11-21,2025-12-20,EXPIRED
+1151,M0028,Mark Aquino,Student Monthly,900,2025-12-21,2026-01-20,Expired
+1152,M0028,Mark Aquino,Student Monthly,900,2026-01-21,2026-02-20,Expired
+1153,M0028,Mark Aquino,Student Monthly,900,2026-02-21,2026-03-20,Expired
+1154,M0028,Mark Aquino,Student Monthly,900,2026-03-24,2026-04-23,EXPIRED
+1155,M0028,Mark Aquino,Student Monthly,900,2026-04-24,2026-05-23,EXPIRED
+1156,M0028,Mark Aquino,Student Monthly,900,2026-05-24,2026-06-23,Expired
+1157,M0028,Mark Aquino,Student Monthly,900,2026-07-05,2026-08-04,Expired
+1158,M0028,Mark Aquino,Student Monthly,900,2026-08-05,2026-09-04,EXPIRED
+1159,M0029,Zoë Ibáñez,Basic Monthly,1200,2025-06-12,2025-07-11,expired
+1160,M0029,Zoë Ibáñez,Annual,12000,2025-07-12,2026-07-11,Expired
+1161,M0029,Zoë Ibáñez,Annual,12000,2026-07-12,2027-07-11,active
+1162,M0030,Ethan Navarro,Basic Monthly,1200,2026-05-05,2026-06-04,Expired
+1163,M0030,Ethan Navarro,Basic Monthly,1200,2026-06-05,2026-07-04,EXPIRED
+1164,M0030,Ethan Navarro,Basic Monthly,1200,2026-07-15,2026-08-14,EXPIRED
+1165,M0030,Ethan Navarro,Basic Monthly,1200,2026-08-29,2026-09-28,Expired
+1166,M0030,Ethan Navarro,Basic Monthly,1200,2026-10-07,2026-11-06,expired
+1167,M0030,Ethan Navarro,Basic Monthly,1200,2026-11-07,2026-12-06,active
+1168,M0031,Luis Tan,Basic Monthly,1200,2026-08-22,2026-09-21,EXPIRED
+1169,M0031,Luis Tan,Basic Monthly,1200,2026-09-22,2026-10-21,Expired
+1170,M0031,Luis Tan,Quarterly,3300,2026-10-22,2027-01-21,ACTIVE
+1171,M0032,Aileen Tan,Premium Monthly,2500,2026-09-29,2026-10-28,Expired
+1172,M0032,Aileen Tan,Premium Monthly,2500,2026-10-29,2026-11-28,expired
+1173,M0033,Trisha Cruz,Basic Monthly,1200,2025-06-16,2025-07-15,EXPIRED
+1174,M0033,Trisha Cruz,Basic Monthly,1200,2025-07-30,2025-08-29,expired
+1175,M0033,Trisha Cruz,Basic Monthly,1200,2025-09-06,2025-10-05,EXPIRED
+1176,M0034,Joy Mendoza,Student Monthly,900,2025-06-04,2025-07-03,expired
+1177,M0034,Joy Mendoza,Student Monthly,900,2025-07-04,2025-08-03,expired
+1178,M0034,Joy Mendoza,Student Monthly,900,2025-08-04,2025-09-03,EXPIRED
+1179,M0034,Joy Mendoza,Student Monthly,900,2025-09-06,2025-10-05,EXPIRED
+1180,M0034,Joy Mendoza,Student Monthly,900,2025-10-06,2025-11-05,EXPIRED
+1181,M0034,Joy Mendoza,Student Monthly,900,2025-11-06,2025-12-05,Expired
+1182,M0034,Joy Mendoza,Quarterly,3300,2025-12-06,2026-03-05,EXPIRED
+1183,M0034,Joy Mendoza,Quarterly,3300,2026-03-06,2026-06-05,EXPIRED
+1184,M0034,Joy Mendoza,Quarterly,3300,2026-06-20,2026-09-19,EXPIRED
+1185,M0034,Joy Mendoza,Quarterly,3300,2026-09-20,2026-12-19,active
+1186,M0035,Lea Chan,Student Monthly,900,2025-06-16,2025-07-15,Expired
+1187,M0035,Lea Chan,Student Monthly,900,2025-07-16,2025-08-15,EXPIRED
+1188,M0036,Lea Morales,Basic Monthly,1200,2025-06-10,2025-07-09,Expired
+1189,M0036,Lea Morales,Basic Monthly,1200,2025-07-13,2025-08-12,Expired
+1190,M0036,Lea Morales,Basic Monthly,1200,2025-08-13,2025-09-12,Expired
+1191,M0036,Lea Morales,Annual,12000,2025-09-13,2026-09-12,EXPIRED
+1192,M0036,Lea Morales,Annual,12000,2026-09-13,2027-09-12,active
+1193,M0037,Grace Navarro,Quarterly,3300,2026-06-22,2026-09-21,EXPIRED
+1194,M0037,Grace Navarro,Basic Monthly,1200,2026-09-22,2026-10-21,Expired
+1195,M0037,Grace Navarro,Basic Monthly,1200,2026-10-22,2026-11-21,expired
+1196,M0037,Grace Navarro,Basic Monthly,1200,2026-11-22,2026-12-21,Active
+1197,M0038,Luis Gomez,Student Monthly,900,2025-06-04,2025-07-03,EXPIRED
+1198,M0038,Luis Gomez,Student Monthly,900,2025-07-04,2025-08-03,expired
+1199,M0038,Luis Gomez,Student Monthly,900,2025-08-15,2025-09-14,EXPIRED
+1200,M0038,Luis Gomez,Student Monthly,900,2025-09-15,2025-10-14,EXPIRED
+1201,M0038,Luis Gomez,Student Monthly,900,2025-10-15,2025-11-14,expired
+1202,M0038,Luis Gomez,Student Monthly,900,2025-11-15,2025-12-14,expired
+1203,M0038,Luis Gomez,Quarterly,3300,2025-12-28,2026-03-27,Expired
+1204,M0038,Luis Gomez,Quarterly,3300,2026-04-12,2026-07-11,expired
+1205,M0038,Luis Gomez,Quarterly,3300,2026-07-12,2026-10-11,expired
+1206,M0038,Luis Gomez,Quarterly,3300,2026-10-12,2027-01-11,Active
+1207,M0039,Rosa Reyes,Premium Monthly,2500,2025-10-15,2025-11-14,expired
+1208,M0039,Rosa Reyes,Premium Monthly,2500,2025-11-15,2025-12-14,EXPIRED
+1209,M0039,Rosa Reyes,Student Monthly,900,2025-12-15,2026-01-14,Expired
+1210,M0039,Rosa Reyes,Student Monthly,900,2026-01-15,2026-02-14,expired
+1211,M0039,Rosa Reyes,Student Monthly,900,2026-02-21,2026-03-20,expired
+1212,M0039,Rosa Reyes,Student Monthly,900,2026-03-21,2026-04-20,Expired
+1213,M0039,Rosa Reyes,Student Monthly,900,2026-04-21,2026-05-20,expired
+1214,M0039,Rosa Reyes,Student Monthly,900,2026-05-22,2026-06-21,EXPIRED
+1215,M0039,Rosa Reyes,Student Monthly,900,2026-06-22,2026-07-21,EXPIRED
+1216,M0039,Rosa Reyes,Premium Monthly,2500,2026-07-25,2026-08-24,Expired
+1217,M0039,Rosa Reyes,Premium Monthly,2500,2026-08-25,2026-09-24,expired
+1218,M0039,Rosa Reyes,Premium Monthly,2500,2026-09-25,2026-10-24,EXPIRED
+1219,M0040,Maria Mendoza,Premium Monthly,2500,2025-06-18,2025-07-17,Expired
+1220,M0040,Maria Mendoza,Student Monthly,900,2025-07-18,2025-08-17,Expired
+1221,M0041,Isabel Santos,Annual,12000,2025-06-03,2026-06-02,Expired
+1222,M0041,Isabel Santos,Basic Monthly,1200,2026-06-03,2026-07-02,EXPIRED
+1223,M0041,Isabel Santos,Basic Monthly,1200,2026-07-03,2026-08-02,EXPIRED
+1224,M0041,Isabel Santos,Student Monthly,900,2026-08-03,2026-09-02,expired
+1225,M0041,Isabel Santos,Student Monthly,900,2026-09-03,2026-10-02,Expired
+1226,M0041,Isabel Santos,Quarterly,3300,2026-10-03,2027-01-02,ACTIVE
+1227,M0042,Paul Morales,Annual,12000,2025-06-13,2026-06-12,EXPIRED
+1228,M0042,Paul Morales,Annual,12000,2026-06-22,2027-06-21,Active
+1229,M0043,Ivan Aquino,Premium Monthly,2500,2025-06-08,2025-07-07,expired
+1230,M0043,Ivan Aquino,Premium Monthly,2500,2025-07-08,2025-08-07,EXPIRED
+1231,M0043,Ivan Aquino,Premium Monthly,2500,2025-08-08,2025-09-07,Expired
+1232,M0043,Ivan Aquino,Premium Monthly,2500,2025-09-08,2025-10-07,EXPIRED
+1233,M0043,Ivan Aquino,Student Monthly,900,2025-10-08,2025-11-07,expired
+1234,M0043,Ivan Aquino,Quarterly,3300,2025-11-08,2026-02-07,Expired
+1235,M0044,Ethan Ramos,Student Monthly,900,2026-01-11,2026-02-10,expired
+1236,M0044,Ethan Ramos,Student Monthly,900,2026-02-11,2026-03-10,EXPIRED
+1237,M0044,Ethan Ramos,Student Monthly,900,2026-03-11,2026-04-10,Expired
+1238,M0044,Ethan Ramos,Student Monthly,900,2026-04-11,2026-05-10,Expired
+1239,M0044,Ethan Ramos,Student Monthly,900,2026-05-11,2026-06-10,EXPIRED
+1240,M0044,Ethan Ramos,Student Monthly,900,2026-06-11,2026-07-10,EXPIRED
+1241,M0044,Ethan Ramos,Student Monthly,900,2026-07-11,2026-08-10,EXPIRED
+1242,M0044,Ethan Ramos,Student Monthly,900,2026-08-11,2026-09-10,Expired
+1243,M0044,Ethan Ramos,Student Monthly,900,2026-09-11,2026-10-10,expired
+1244,M0044,Ethan Ramos,Student Monthly,900,2026-10-11,2026-11-10,expired
+1245,M0044,Ethan Ramos,Basic Monthly,1200,2026-11-11,2026-12-10,Active
+1246,M0045,José Ramos,Student Monthly,900,2025-11-08,2025-12-07,Expired
+1247,M0045,José Ramos,Student Monthly,900,2025-12-08,2026-01-07,Expired
+1248,M0045,José Ramos,Student Monthly,900,2026-01-22,2026-02-21,expired
+1249,M0045,José Ramos,Student Monthly,900,2026-02-22,2026-03-21,Expired
+1250,M0045,José Ramos,Premium Monthly,2500,2026-03-22,2026-04-21,expired
+1251,M0045,José Ramos,Premium Monthly,2500,2026-05-05,2026-06-04,EXPIRED
+1252,M0045,José Ramos,Premium Monthly,2500,2026-06-05,2026-07-04,expired
+1253,M0045,José Ramos,Premium Monthly,2500,2026-07-05,2026-08-04,EXPIRED
+1254,M0045,José Ramos,Premium Monthly,2500,2026-08-05,2026-09-04,Expired
+1255,M0045,José Ramos,Student Monthly,900,2026-09-05,2026-10-04,expired
+1256,M0046,Nina Morales,Basic Monthly,1200,2025-10-16,2025-11-15,EXPIRED
+1257,M0046,Nina Morales,Basic Monthly,1200,2025-11-23,2025-12-22,EXPIRED
+1258,M0046,Nina Morales,Basic Monthly,1200,2025-12-23,2026-01-22,expired
+1259,M0046,Nina Morales,Basic Monthly,1200,2026-01-23,2026-02-22,expired
+1260,M0046,Nina Morales,Basic Monthly,1200,2026-03-03,2026-04-02,Expired
+1261,M0046,Nina Morales,Basic Monthly,1200,2026-04-03,2026-05-02,EXPIRED
+1262,M0046,Nina Morales,Quarterly,3300,2026-05-03,2026-08-02,Expired
+1263,M0046,Nina Morales,Quarterly,3300,2026-08-03,2026-11-02,EXPIRED
+1264,M0046,Nina Morales,Quarterly,3300,2026-11-03,2027-02-02,active
+1265,M0047,Lea Muñoz,Quarterly,3300,2025-06-21,2025-09-20,EXPIRED
+1266,M0047,Lea Muñoz,Quarterly,3300,2025-10-04,2026-01-03,EXPIRED
+1267,M0047,Lea Muñoz,Quarterly,3300,2026-01-04,2026-04-03,expired
+1268,M0047,Lea Muñoz,Quarterly,3300,2026-04-04,2026-07-03,EXPIRED
+1269,M0047,Lea Muñoz,Quarterly,3300,2026-07-04,2026-10-03,Expired
+1270,M0047,Lea Muñoz,Quarterly,3300,2026-10-04,2027-01-03,ACTIVE
+1271,M0048,Ana Garcia,Basic Monthly,1200,2026-01-14,2026-02-13,EXPIRED
+1272,M0048,Ana Garcia,Basic Monthly,1200,2026-02-15,2026-03-14,Expired
+1273,M0048,Ana Garcia,Basic Monthly,1200,2026-03-15,2026-04-14,Expired
+1274,M0048,Ana Garcia,Basic Monthly,1200,2026-04-15,2026-05-14,Expired
+1275,M0048,Ana Garcia,Basic Monthly,1200,2026-05-15,2026-06-14,EXPIRED
+1276,M0048,Ana Garcia,Basic Monthly,1200,2026-06-28,2026-07-27,Expired
+1277,M0048,Ana Garcia,Basic Monthly,1200,2026-07-28,2026-08-27,expired
+1278,M0048,Ana Garcia,Basic Monthly,1200,2026-08-28,2026-09-27,expired
+1279,M0048,Ana Garcia,Basic Monthly,1200,2026-09-28,2026-10-27,EXPIRED
+1280,M0048,Ana Garcia,Basic Monthly,1200,2026-10-28,2026-11-27,Expired
+1281,M0048,Ana Garcia,Basic Monthly,1200,2026-11-28,2026-12-27,ACTIVE
+1282,M0049,Luis Mendoza,Annual,12000,2026-03-03,2027-03-02,ACTIVE
+1283,M0050,Zoë Tan,Quarterly,3300,2025-06-18,2025-09-17,Expired
+1284,M0050,Zoë Tan,Student Monthly,900,2025-09-21,2025-10-20,EXPIRED
+1285,M0050,Zoë Tan,Student Monthly,900,2025-10-31,2025-11-29,expired
+1286,M0050,Zoë Tan,Annual,12000,2025-12-09,2026-12-08,Active
+1287,M0051,José Santos,Annual,12000,2026-09-09,2027-09-08,active
+1288,M0052,Bea Peña,Basic Monthly,1200,2025-06-30,2025-07-29,Expired
+1289,M0052,Bea Peña,Basic Monthly,1200,2025-07-30,2025-08-29,expired
+1290,M0052,Bea Peña,Basic Monthly,1200,2025-08-30,2025-09-29,Expired
+1291,M0052,Bea Peña,Basic Monthly,1200,2025-09-30,2025-10-29,EXPIRED
+1292,M0052,Bea Peña,Basic Monthly,1200,2025-11-09,2025-12-08,EXPIRED
+1293,M0052,Bea Peña,Basic Monthly,1200,2025-12-09,2026-01-08,Expired
+1294,M0052,Bea Peña,Basic Monthly,1200,2026-01-09,2026-02-08,EXPIRED
+1295,M0052,Bea Peña,Basic Monthly,1200,2026-02-09,2026-03-08,EXPIRED
+1296,M0053,Mark Chan,Annual,12000,2025-06-02,2026-06-01,expired
+1297,M0054,Rafael Garcia,Basic Monthly,1200,2026-04-08,2026-05-07,expired
+1298,M0054,Rafael Garcia,Basic Monthly,1200,2026-05-08,2026-06-07,EXPIRED
+1299,M0054,Rafael Garcia,Basic Monthly,1200,2026-06-22,2026-07-21,expired
+1300,M0054,Rafael Garcia,Basic Monthly,1200,2026-07-22,2026-08-21,expired
+1301,M0054,Rafael Garcia,Student Monthly,900,2026-08-22,2026-09-21,EXPIRED
+1302,M0054,Rafael Garcia,Student Monthly,900,2026-09-22,2026-10-21,expired
+1303,M0054,Rafael Garcia,Student Monthly,900,2026-10-22,2026-11-21,Expired
+1304,M0054,Rafael Garcia,Student Monthly,900,2026-11-22,2026-12-21,Active
+1305,M0055,Joy Lim,Quarterly,3300,2026-01-13,2026-04-12,EXPIRED
+1306,M0055,Joy Lim,Quarterly,3300,2026-04-13,2026-07-12,EXPIRED
+1307,M0055,Joy Lim,Quarterly,3300,2026-07-13,2026-10-12,expired
+1308,M0055,Joy Lim,Quarterly,3300,2026-10-13,2027-01-12,Active
+1309,M0056,Jonas Chan,Student Monthly,900,2025-10-12,2025-11-11,expired
+1310,M0056,Jonas Chan,Student Monthly,900,2025-11-12,2025-12-11,expired
+1311,M0056,Jonas Chan,Basic Monthly,1200,2025-12-18,2026-01-17,expired
+1312,M0056,Jonas Chan,Basic Monthly,1200,2026-01-23,2026-02-22,EXPIRED
+1313,M0056,Jonas Chan,Basic Monthly,1200,2026-02-23,2026-03-22,expired
+1314,M0057,Renée Torres,Student Monthly,900,2025-12-28,2026-01-27,EXPIRED
+1315,M0057,Renée Torres,Student Monthly,900,2026-01-28,2026-02-27,expired
+1316,M0057,Renée Torres,Student Monthly,900,2026-03-12,2026-04-11,EXPIRED
+1317,M0057,Renée Torres,Student Monthly,900,2026-04-12,2026-05-11,EXPIRED
+1318,M0058,Paolo Ramos,Quarterly,3300,2025-06-30,2025-09-29,EXPIRED
+1319,M0058,Paolo Ramos,Quarterly,3300,2025-10-08,2026-01-07,expired
+1320,M0058,Paolo Ramos,Student Monthly,900,2026-01-08,2026-02-07,Expired
+1321,M0058,Paolo Ramos,Student Monthly,900,2026-02-08,2026-03-07,EXPIRED
+1322,M0058,Paolo Ramos,Student Monthly,900,2026-03-13,2026-04-12,Expired
+1323,M0058,Paolo Ramos,Student Monthly,900,2026-04-13,2026-05-12,EXPIRED
+1324,M0058,Paolo Ramos,Student Monthly,900,2026-05-13,2026-06-12,EXPIRED
+1325,M0058,Paolo Ramos,Student Monthly,900,2026-06-13,2026-07-12,Expired
+1326,M0058,Paolo Ramos,Student Monthly,900,2026-07-13,2026-08-12,expired
+1327,M0058,Paolo Ramos,Student Monthly,900,2026-08-20,2026-09-19,Expired
+1328,M0058,Paolo Ramos,Student Monthly,900,2026-09-20,2026-10-19,Expired
+1329,M0058,Paolo Ramos,Student Monthly,900,2026-10-20,2026-11-19,expired
+1330,M0058,Paolo Ramos,Student Monthly,900,2026-11-20,2026-12-19,Active
+1331,M0059,José Peña,Annual,12000,2025-09-28,2026-09-27,EXPIRED
+1332,M0060,Mae Ibáñez,Student Monthly,900,2025-06-14,2025-07-13,EXPIRED
+1333,M0060,Mae Ibáñez,Quarterly,3300,2025-07-14,2025-10-13,expired
+1334,M0061,Joy Peña,Annual,12000,2025-09-29,2026-09-28,Expired
+1335,M0061,Joy Peña,Annual,12000,2026-09-29,2027-09-28,ACTIVE
+1336,M0062,Miguel Ramos,Premium Monthly,2500,2025-08-24,2025-09-23,expired
+1337,M0062,Miguel Ramos,Premium Monthly,2500,2025-10-06,2025-11-05,Expired
+1338,M0063,Maria Lopez,Basic Monthly,1200,2026-09-22,2026-10-21,Expired
+1339,M0063,Maria Lopez,Premium Monthly,2500,2026-10-22,2026-11-21,Expired
+1340,M0063,Maria Lopez,Premium Monthly,2500,2026-11-22,2026-12-21,ACTIVE
+1341,M0064,Miguel Gomez,Student Monthly,900,2025-06-13,2025-07-12,expired
+1342,M0064,Miguel Gomez,Student Monthly,900,2025-07-13,2025-08-12,expired
+1343,M0064,Miguel Gomez,Student Monthly,900,2025-08-13,2025-09-12,EXPIRED
+1344,M0064,Miguel Gomez,Student Monthly,900,2025-09-13,2025-10-12,expired
+1345,M0064,Miguel Gomez,Student Monthly,900,2025-10-13,2025-11-12,Expired
+1346,M0064,Miguel Gomez,Student Monthly,900,2025-11-18,2025-12-17,EXPIRED
+1347,M0064,Miguel Gomez,Student Monthly,900,2025-12-18,2026-01-17,expired
+1348,M0064,Miguel Gomez,Student Monthly,900,2026-01-24,2026-02-23,Expired
+1349,M0065,Miguel Santos,Basic Monthly,1200,2025-06-02,2025-07-01,expired
+1350,M0065,Miguel Santos,Basic Monthly,1200,2025-07-02,2025-08-01,EXPIRED
+1351,M0065,Miguel Santos,Basic Monthly,1200,2025-08-08,2025-09-07,Expired
+1352,M0065,Miguel Santos,Basic Monthly,1200,2025-09-08,2025-10-07,Expired
+1353,M0065,Miguel Santos,Basic Monthly,1200,2025-10-08,2025-11-07,Expired
+1354,M0065,Miguel Santos,Basic Monthly,1200,2025-11-08,2025-12-07,expired
+1355,M0065,Miguel Santos,Basic Monthly,1200,2025-12-18,2026-01-17,expired
+1356,M0065,Miguel Santos,Basic Monthly,1200,2026-01-18,2026-02-17,Expired
+1357,M0065,Miguel Santos,Basic Monthly,1200,2026-02-28,2026-03-27,EXPIRED
+1358,M0065,Miguel Santos,Student Monthly,900,2026-03-28,2026-04-27,EXPIRED
+1359,M0065,Miguel Santos,Student Monthly,900,2026-05-08,2026-06-07,Expired
+1360,M0065,Miguel Santos,Student Monthly,900,2026-06-08,2026-07-07,expired
+1361,M0065,Miguel Santos,Student Monthly,900,2026-07-08,2026-08-07,EXPIRED
+1362,M0065,Miguel Santos,Student Monthly,900,2026-08-08,2026-09-07,EXPIRED
+1363,M0065,Miguel Santos,Annual,12000,2026-09-08,2027-09-07,Active
+1364,M0066,Nina Lim,Quarterly,3300,2025-06-05,2025-09-04,EXPIRED
+1365,M0066,Nina Lim,Quarterly,3300,2025-09-05,2025-12-04,EXPIRED
+1366,M0066,Nina Lim,Quarterly,3300,2025-12-05,2026-03-04,expired
+1367,M0066,Nina Lim,Student Monthly,900,2026-03-05,2026-04-04,Expired
+1368,M0066,Nina Lim,Student Monthly,900,2026-04-05,2026-05-04,expired
+1369,M0066,Nina Lim,Student Monthly,900,2026-05-05,2026-06-04,EXPIRED
+1370,M0066,Nina Lim,Student Monthly,900,2026-06-05,2026-07-04,EXPIRED
+1371,M0066,Nina Lim,Premium Monthly,2500,2026-07-05,2026-08-04,EXPIRED
+1372,M0066,Nina Lim,Premium Monthly,2500,2026-08-05,2026-09-04,EXPIRED
+1373,M0066,Nina Lim,Premium Monthly,2500,2026-09-19,2026-10-18,EXPIRED
+1374,M0066,Nina Lim,Basic Monthly,1200,2026-10-19,2026-11-18,Expired
+1375,M0066,Nina Lim,Basic Monthly,1200,2026-11-19,2026-12-18,active
+1376,M0067,Chloé Cruz,Annual,12000,2025-06-03,2026-06-02,expired
+1377,M0067,Chloé Cruz,Annual,12000,2026-06-03,2027-06-02,Active
+1378,M0068,Carlo Villanueva,Student Monthly,900,2026-11-05,2026-12-04,Active
+1379,M0069,Luis Chan,Basic Monthly,1200,2026-07-24,2026-08-23,Expired
+1380,M0069,Luis Chan,Basic Monthly,1200,2026-08-24,2026-09-23,Expired
+1381,M0069,Luis Chan,Basic Monthly,1200,2026-09-24,2026-10-23,Expired
+1382,M0069,Luis Chan,Basic Monthly,1200,2026-10-24,2026-11-23,EXPIRED
+1383,M0069,Luis Chan,Basic Monthly,1200,2026-11-24,2026-12-23,Active
+1384,M0070,Chloé Morales,Annual,12000,2025-07-06,2026-07-05,EXPIRED
+1385,M0071,Rafael Peña,Quarterly,3300,2025-11-02,2026-02-01,expired
+1386,M0071,Rafael Peña,Quarterly,3300,2026-02-09,2026-05-08,expired
+1387,M0071,Rafael Peña,Quarterly,3300,2026-05-09,2026-08-08,expired
+1388,M0072,Daniel Aquino,Student Monthly,900,2025-12-20,2026-01-19,expired
+1389,M0072,Daniel Aquino,Quarterly,3300,2026-01-20,2026-04-19,EXPIRED
+1390,M0072,Daniel Aquino,Quarterly,3300,2026-04-20,2026-07-19,EXPIRED
+1391,M0072,Daniel Aquino,Quarterly,3300,2026-07-20,2026-10-19,EXPIRED
+1392,M0072,Daniel Aquino,Quarterly,3300,2026-10-20,2027-01-19,active
+1393,M0073,Sofia Garcia,Quarterly,3300,2025-06-21,2025-09-20,Expired
+1394,M0073,Sofia Garcia,Quarterly,3300,2025-09-21,2025-12-20,expired
+1395,M0073,Sofia Garcia,Quarterly,3300,2026-01-01,2026-03-31,expired
+1396,M0073,Sofia Garcia,Quarterly,3300,2026-04-01,2026-06-30,EXPIRED
+1397,M0073,Sofia Garcia,Quarterly,3300,2026-07-01,2026-09-30,EXPIRED
+1398,M0073,Sofia Garcia,Quarterly,3300,2026-10-01,2026-12-31,active
+1399,M0074,Paul Navarro,Annual,12000,2026-07-04,2027-07-03,ACTIVE
+1400,M0075,Ramon Bautista,Premium Monthly,2500,2025-06-08,2025-07-07,Expired
+1401,M0075,Ramon Bautista,Premium Monthly,2500,2025-07-08,2025-08-07,Expired
+1402,M0075,Ramon Bautista,Premium Monthly,2500,2025-08-08,2025-09-07,expired
+1403,M0075,Ramon Bautista,Premium Monthly,2500,2025-09-13,2025-10-12,expired
+1404,M0075,Ramon Bautista,Premium Monthly,2500,2025-10-13,2025-11-12,expired
+1405,M0075,Ramon Bautista,Premium Monthly,2500,2025-11-13,2025-12-12,EXPIRED
+1406,M0075,Ramon Bautista,Quarterly,3300,2025-12-13,2026-03-12,expired
+1407,M0075,Ramon Bautista,Quarterly,3300,2026-03-24,2026-06-23,expired
+1408,M0075,Ramon Bautista,Quarterly,3300,2026-06-26,2026-09-25,Expired
+1409,M0075,Ramon Bautista,Quarterly,3300,2026-09-29,2026-12-28,active
+1410,M0076,Hannah Castillo,Basic Monthly,1200,2025-11-11,2025-12-10,expired
+1411,M0076,Hannah Castillo,Basic Monthly,1200,2025-12-11,2026-01-10,Expired
+1412,M0077,Oscar Flores,Annual,12000,2026-06-02,2027-06-01,Active
+1413,M0078,Hannah Gomez,Basic Monthly,1200,2025-06-15,2025-07-14,EXPIRED
+1414,M0078,Hannah Gomez,Basic Monthly,1200,2025-07-15,2025-08-14,Expired
+1415,M0078,Hannah Gomez,Basic Monthly,1200,2025-08-15,2025-09-14,expired
+1416,M0078,Hannah Gomez,Basic Monthly,1200,2025-09-15,2025-10-14,Expired
+1417,M0078,Hannah Gomez,Basic Monthly,1200,2025-10-16,2025-11-15,Expired
+1418,M0078,Hannah Gomez,Basic Monthly,1200,2025-11-16,2025-12-15,EXPIRED
+1419,M0078,Hannah Gomez,Student Monthly,900,2025-12-16,2026-01-15,Expired
+1420,M0078,Hannah Gomez,Student Monthly,900,2026-01-16,2026-02-15,Expired
+1421,M0078,Hannah Gomez,Student Monthly,900,2026-02-16,2026-03-15,EXPIRED
+1422,M0078,Hannah Gomez,Student Monthly,900,2026-03-16,2026-04-15,Expired
+1423,M0079,Zoë Bautista,Annual,12000,2026-05-17,2027-05-16,ACTIVE
+1424,M0080,Ana Morales,Annual,12000,2025-06-09,2026-06-08,expired
+1425,M0080,Ana Morales,Annual,12000,2026-06-09,2027-06-08,active
+1426,M0081,Aileen Flores,Basic Monthly,1200,2026-01-30,2026-02-27,Expired
+1427,M0081,Aileen Flores,Basic Monthly,1200,2026-02-28,2026-03-27,Expired
+1428,M0081,Aileen Flores,Basic Monthly,1200,2026-04-01,2026-04-30,EXPIRED
+1429,M0081,Aileen Flores,Basic Monthly,1200,2026-05-01,2026-05-31,Expired
+1430,M0081,Aileen Flores,Basic Monthly,1200,2026-06-02,2026-07-01,EXPIRED
+1431,M0081,Aileen Flores,Basic Monthly,1200,2026-07-03,2026-08-02,expired
+1432,M0081,Aileen Flores,Basic Monthly,1200,2026-08-03,2026-09-02,EXPIRED
+1433,M0081,Aileen Flores,Student Monthly,900,2026-09-05,2026-10-04,expired
+1434,M0081,Aileen Flores,Student Monthly,900,2026-10-08,2026-11-07,expired
+1435,M0081,Aileen Flores,Student Monthly,900,2026-11-08,2026-12-07,active
+1436,M0082,Oscar Morales,Annual,12000,2025-06-20,2026-06-19,Expired
+1437,M0082,Oscar Morales,Annual,12000,2026-06-20,2027-06-19,ACTIVE
+1438,M0083,Sofia Lopez,Student Monthly,900,2025-06-09,2025-07-08,EXPIRED
+1439,M0083,Sofia Lopez,Student Monthly,900,2025-07-09,2025-08-08,expired
+1440,M0083,Sofia Lopez,Student Monthly,900,2025-08-09,2025-09-08,Expired
+1441,M0084,Mae Chan,Basic Monthly,1200,2025-06-18,2025-07-17,Expired
+1442,M0084,Mae Chan,Student Monthly,900,2025-07-18,2025-08-17,expired
+1443,M0084,Mae Chan,Student Monthly,900,2025-08-18,2025-09-17,Expired
+1444,M0084,Mae Chan,Student Monthly,900,2025-09-18,2025-10-17,expired
+1445,M0084,Mae Chan,Student Monthly,900,2025-10-18,2025-11-17,EXPIRED
+1446,M0084,Mae Chan,Student Monthly,900,2025-11-19,2025-12-18,Expired
+1447,M0084,Mae Chan,Student Monthly,900,2025-12-19,2026-01-18,expired
+1448,M0084,Mae Chan,Student Monthly,900,2026-01-19,2026-02-18,Expired
+1449,M0084,Mae Chan,Student Monthly,900,2026-02-19,2026-03-18,EXPIRED
+1450,M0084,Mae Chan,Student Monthly,900,2026-03-26,2026-04-25,Expired
+1451,M0084,Mae Chan,Basic Monthly,1200,2026-05-11,2026-06-10,expired
+1452,M0084,Mae Chan,Premium Monthly,2500,2026-06-11,2026-07-10,EXPIRED
+1453,M0085,Ana Tan,Basic Monthly,1200,2025-06-01,2025-06-30,EXPIRED
+1454,M0085,Ana Tan,Basic Monthly,1200,2025-07-05,2025-08-04,expired
+1455,M0085,Ana Tan,Basic Monthly,1200,2025-08-05,2025-09-04,EXPIRED
+1456,M0085,Ana Tan,Basic Monthly,1200,2025-09-05,2025-10-04,expired
+1457,M0085,Ana Tan,Basic Monthly,1200,2025-10-11,2025-11-10,Expired
+1458,M0085,Ana Tan,Basic Monthly,1200,2025-11-11,2025-12-10,EXPIRED
+1459,M0085,Ana Tan,Basic Monthly,1200,2025-12-21,2026-01-20,EXPIRED
+1460,M0085,Ana Tan,Basic Monthly,1200,2026-01-21,2026-02-20,Expired
+1461,M0085,Ana Tan,Basic Monthly,1200,2026-02-21,2026-03-20,EXPIRED
+1462,M0085,Ana Tan,Basic Monthly,1200,2026-03-21,2026-04-20,EXPIRED
+1463,M0085,Ana Tan,Basic Monthly,1200,2026-04-21,2026-05-20,Expired
+1464,M0085,Ana Tan,Basic Monthly,1200,2026-05-21,2026-06-20,EXPIRED
+1465,M0085,Ana Tan,Basic Monthly,1200,2026-06-21,2026-07-20,expired
+1466,M0085,Ana Tan,Premium Monthly,2500,2026-07-21,2026-08-20,Expired
+1467,M0086,Joy Villanueva,Premium Monthly,2500,2026-09-22,2026-10-21,expired
+1468,M0086,Joy Villanueva,Premium Monthly,2500,2026-11-01,2026-11-30,active
+1469,M0087,Ana Ibáñez,Basic Monthly,1200,2025-06-18,2025-07-17,Expired
+1470,M0088,Aileen Lim,Student Monthly,900,2025-07-17,2025-08-16,Expired
+1471,M0088,Aileen Lim,Basic Monthly,1200,2025-08-20,2025-09-19,expired
+1472,M0088,Aileen Lim,Basic Monthly,1200,2025-10-02,2025-11-01,expired
+1473,M0088,Aileen Lim,Basic Monthly,1200,2025-11-06,2025-12-05,expired
+1474,M0088,Aileen Lim,Basic Monthly,1200,2025-12-06,2026-01-05,EXPIRED
+1475,M0088,Aileen Lim,Student Monthly,900,2026-01-06,2026-02-05,Expired
+1476,M0088,Aileen Lim,Student Monthly,900,2026-02-06,2026-03-05,Expired
+1477,M0088,Aileen Lim,Quarterly,3300,2026-03-06,2026-06-05,EXPIRED
+1478,M0088,Aileen Lim,Quarterly,3300,2026-06-13,2026-09-12,EXPIRED
+1479,M0088,Aileen Lim,Quarterly,3300,2026-09-13,2026-12-12,ACTIVE
+1480,M0089,Noel Reyes,Annual,12000,2025-09-03,2026-09-02,Expired
+1481,M0089,Noel Reyes,Annual,12000,2026-09-03,2027-09-02,ACTIVE
+1482,M0090,Mae Lopez,Premium Monthly,2500,2026-10-10,2026-11-09,Expired
+1483,M0090,Mae Lopez,Premium Monthly,2500,2026-11-10,2026-12-09,ACTIVE
+1484,M0091,Bea Reyes,Annual,12000,2025-06-09,2026-06-08,expired
+1485,M0091,Bea Reyes,Basic Monthly,1200,2026-06-09,2026-07-08,Expired
+1486,M0091,Bea Reyes,Basic Monthly,1200,2026-07-09,2026-08-08,expired
+1487,M0091,Bea Reyes,Basic Monthly,1200,2026-08-09,2026-09-08,Expired
+1488,M0091,Bea Reyes,Basic Monthly,1200,2026-09-09,2026-10-08,Expired
+1489,M0091,Bea Reyes,Basic Monthly,1200,2026-10-09,2026-11-08,Expired
+1490,M0091,Bea Reyes,Basic Monthly,1200,2026-11-21,2026-12-20,ACTIVE
+1491,M0092,Grace Lopez,Quarterly,3300,2025-06-14,2025-09-13,Expired
+1492,M0092,Grace Lopez,Basic Monthly,1200,2025-09-14,2025-10-13,expired
+1493,M0092,Grace Lopez,Basic Monthly,1200,2025-10-14,2025-11-13,Expired
+1494,M0092,Grace Lopez,Basic Monthly,1200,2025-11-18,2025-12-17,expired
+1495,M0092,Grace Lopez,Basic Monthly,1200,2025-12-24,2026-01-23,EXPIRED
+1496,M0092,Grace Lopez,Basic Monthly,1200,2026-01-24,2026-02-23,Expired
+1497,M0092,Grace Lopez,Basic Monthly,1200,2026-02-24,2026-03-23,Expired
+1498,M0092,Grace Lopez,Basic Monthly,1200,2026-03-28,2026-04-27,Expired
+1499,M0092,Grace Lopez,Basic Monthly,1200,2026-04-28,2026-05-27,expired
+1500,M0092,Grace Lopez,Basic Monthly,1200,2026-06-11,2026-07-10,expired
+1501,M0092,Grace Lopez,Basic Monthly,1200,2026-07-15,2026-08-14,EXPIRED
+1502,M0092,Grace Lopez,Annual,12000,2026-08-18,2027-08-17,ACTIVE
+1503,M0093,Rafael Flores,Student Monthly,900,2025-06-12,2025-07-11,Expired
+1504,M0093,Rafael Flores,Student Monthly,900,2025-07-12,2025-08-11,EXPIRED
+1505,M0093,Rafael Flores,Student Monthly,900,2025-08-14,2025-09-13,EXPIRED
+1506,M0093,Rafael Flores,Student Monthly,900,2025-09-14,2025-10-13,Expired
+1507,M0093,Rafael Flores,Student Monthly,900,2025-10-14,2025-11-13,Expired
+1508,M0093,Rafael Flores,Student Monthly,900,2025-11-14,2025-12-13,EXPIRED
+1509,M0093,Rafael Flores,Student Monthly,900,2025-12-14,2026-01-13,expired
+1510,M0093,Rafael Flores,Student Monthly,900,2026-01-14,2026-02-13,Expired
+1511,M0093,Rafael Flores,Student Monthly,900,2026-02-14,2026-03-13,expired
+1512,M0093,Rafael Flores,Student Monthly,900,2026-03-14,2026-04-13,EXPIRED
+1513,M0093,Rafael Flores,Student Monthly,900,2026-04-14,2026-05-13,expired
+1514,M0093,Rafael Flores,Student Monthly,900,2026-05-14,2026-06-13,EXPIRED
+1515,M0093,Rafael Flores,Student Monthly,900,2026-06-20,2026-07-19,EXPIRED
+1516,M0093,Rafael Flores,Student Monthly,900,2026-07-20,2026-08-19,Expired
+1517,M0093,Rafael Flores,Student Monthly,900,2026-08-20,2026-09-19,Expired
+1518,M0093,Rafael Flores,Student Monthly,900,2026-09-20,2026-10-19,expired
+1519,M0093,Rafael Flores,Student Monthly,900,2026-10-20,2026-11-19,expired
+1520,M0094,Paul Villanueva,Annual,12000,2026-03-25,2027-03-24,Active
+1521,M0095,Renée Garcia,Basic Monthly,1200,2025-06-15,2025-07-14,EXPIRED
+1522,M0095,Renée Garcia,Basic Monthly,1200,2025-07-15,2025-08-14,EXPIRED
+1523,M0095,Renée Garcia,Student Monthly,900,2025-08-15,2025-09-14,EXPIRED
+1524,M0095,Renée Garcia,Student Monthly,900,2025-09-15,2025-10-14,Expired
+1525,M0095,Renée Garcia,Student Monthly,900,2025-10-15,2025-11-14,EXPIRED
+1526,M0095,Renée Garcia,Student Monthly,900,2025-11-15,2025-12-14,expired
+1527,M0095,Renée Garcia,Student Monthly,900,2025-12-15,2026-01-14,expired
+1528,M0095,Renée Garcia,Student Monthly,900,2026-01-15,2026-02-14,Expired
+1529,M0095,Renée Garcia,Student Monthly,900,2026-02-27,2026-03-26,Expired
+1530,M0095,Renée Garcia,Student Monthly,900,2026-03-27,2026-04-26,EXPIRED
+1531,M0095,Renée Garcia,Student Monthly,900,2026-04-30,2026-05-29,expired
+1532,M0095,Renée Garcia,Annual,12000,2026-05-30,2027-05-29,active
+1533,M0096,Zoë Navarro,Quarterly,3300,2026-01-09,2026-04-08,EXPIRED
+1534,M0096,Zoë Navarro,Quarterly,3300,2026-04-09,2026-07-08,Expired
+1535,M0096,Zoë Navarro,Quarterly,3300,2026-07-22,2026-10-21,Expired
+1536,M0096,Zoë Navarro,Quarterly,3300,2026-10-22,2027-01-21,ACTIVE
+1537,M0097,Mark Morales,Annual,12000,2025-06-15,2026-06-14,Expired
+1538,M0097,Mark Morales,Annual,12000,2026-06-22,2027-06-21,Active
+1539,M0098,Oscar Santos,Quarterly,3300,2025-06-20,2025-09-19,expired
+1540,M0098,Oscar Santos,Quarterly,3300,2025-09-20,2025-12-19,Expired
+1541,M0099,Noel Garcia,Annual,12000,2025-06-17,2026-06-16,expired
+1542,M0100,Grace Villanueva,Premium Monthly,2500,2025-06-27,2025-07-26,Expired
+1543,M0100,Grace Villanueva,Premium Monthly,2500,2025-07-27,2025-08-26,expired
+1544,M0100,Grace Villanueva,Premium Monthly,2500,2025-08-27,2025-09-26,expired
+1545,M0100,Grace Villanueva,Premium Monthly,2500,2025-09-27,2025-10-26,Expired
+1546,M0100,Grace Villanueva,Premium Monthly,2500,2025-11-08,2025-12-07,EXPIRED
+1547,M0100,Grace Villanueva,Annual,12000,2025-12-08,2026-12-07,Active
+1548,M0101,Rafael Lim,Student Monthly,900,2025-06-05,2025-07-04,EXPIRED
+1549,M0101,Rafael Lim,Student Monthly,900,2025-07-15,2025-08-14,Expired
+1550,M0101,Rafael Lim,Basic Monthly,1200,2025-08-20,2025-09-19,EXPIRED
+1551,M0101,Rafael Lim,Basic Monthly,1200,2025-09-20,2025-10-19,EXPIRED
+1552,M0101,Rafael Lim,Basic Monthly,1200,2025-10-30,2025-11-29,expired
+1553,M0101,Rafael Lim,Basic Monthly,1200,2025-11-30,2025-12-29,expired
+1554,M0101,Rafael Lim,Basic Monthly,1200,2025-12-30,2026-01-29,EXPIRED
+1555,M0101,Rafael Lim,Basic Monthly,1200,2026-02-11,2026-03-10,EXPIRED
+1556,M0101,Rafael Lim,Basic Monthly,1200,2026-03-11,2026-04-10,expired
+1557,M0101,Rafael Lim,Basic Monthly,1200,2026-04-11,2026-05-10,Expired
+1558,M0101,Rafael Lim,Basic Monthly,1200,2026-05-17,2026-06-16,Expired
+1559,M0101,Rafael Lim,Basic Monthly,1200,2026-06-25,2026-07-24,Expired
+1560,M0101,Rafael Lim,Basic Monthly,1200,2026-07-25,2026-08-24,Expired
+1561,M0101,Rafael Lim,Basic Monthly,1200,2026-08-25,2026-09-24,Expired
+1562,M0101,Rafael Lim,Basic Monthly,1200,2026-09-28,2026-10-27,expired
+1563,M0101,Rafael Lim,Basic Monthly,1200,2026-10-28,2026-11-27,expired
+1564,M0101,Rafael Lim,Basic Monthly,1200,2026-11-28,2026-12-27,active
+1565,M0102,Miguel Dubois,Student Monthly,900,2026-10-16,2026-11-15,EXPIRED
+1566,M0102,Miguel Dubois,Annual,12000,2026-11-16,2027-11-15,active
+1567,M0103,Patricia Gomez,Annual,12000,2026-08-07,2027-08-06,active
+1568,M0104,Victor Peña,Annual,12000,2026-10-02,2027-10-01,ACTIVE
+1569,M0105,Carlo Morales,Premium Monthly,2500,2026-01-01,2026-01-31,expired
+1570,M0105,Carlo Morales,Premium Monthly,2500,2026-02-01,2026-02-28,Expired
+1571,M0105,Carlo Morales,Premium Monthly,2500,2026-03-01,2026-03-31,Expired
+1572,M0105,Carlo Morales,Premium Monthly,2500,2026-04-01,2026-04-30,Expired
+1573,M0105,Carlo Morales,Premium Monthly,2500,2026-05-01,2026-05-31,expired
+1574,M0105,Carlo Morales,Premium Monthly,2500,2026-06-01,2026-06-30,Expired
+1575,M0105,Carlo Morales,Premium Monthly,2500,2026-07-06,2026-08-05,EXPIRED
+1576,M0105,Carlo Morales,Premium Monthly,2500,2026-08-19,2026-09-18,expired
+1577,M0105,Carlo Morales,Premium Monthly,2500,2026-09-19,2026-10-18,Expired
+1578,M0105,Carlo Morales,Premium Monthly,2500,2026-10-19,2026-11-18,EXPIRED
+1579,M0105,Carlo Morales,Premium Monthly,2500,2026-11-19,2026-12-18,active
+1580,M0106,Patricia Lim,Quarterly,3300,2025-06-06,2025-09-05,expired
+1581,M0106,Patricia Lim,Quarterly,3300,2025-09-06,2025-12-05,EXPIRED
+1582,M0106,Patricia Lim,Quarterly,3300,2025-12-06,2026-03-05,EXPIRED
+1583,M0106,Patricia Lim,Quarterly,3300,2026-03-06,2026-06-05,Expired
+1584,M0106,Patricia Lim,Quarterly,3300,2026-06-06,2026-09-05,expired
+1585,M0106,Patricia Lim,Quarterly,3300,2026-09-06,2026-12-05,Active
+1586,M0107,Andrés Gomez,Basic Monthly,1200,2026-03-29,2026-04-28,expired
+1587,M0107,Andrés Gomez,Basic Monthly,1200,2026-04-29,2026-05-28,Expired
+1588,M0107,Andrés Gomez,Basic Monthly,1200,2026-05-29,2026-06-28,Expired
+1589,M0107,Andrés Gomez,Quarterly,3300,2026-07-03,2026-10-02,EXPIRED
+1590,M0107,Andrés Gomez,Quarterly,3300,2026-10-03,2027-01-02,ACTIVE
+1591,M0108,Trisha Villanueva,Quarterly,3300,2025-06-05,2025-09-04,Expired
+1592,M0109,Luis Aquino,Basic Monthly,1200,2025-06-04,2025-07-03,Expired
+1593,M0109,Luis Aquino,Basic Monthly,1200,2025-07-04,2025-08-03,EXPIRED
+1594,M0109,Luis Aquino,Basic Monthly,1200,2025-08-04,2025-09-03,EXPIRED
+1595,M0109,Luis Aquino,Basic Monthly,1200,2025-09-04,2025-10-03,Expired
+1596,M0109,Luis Aquino,Premium Monthly,2500,2025-10-04,2025-11-03,Expired
+1597,M0109,Luis Aquino,Premium Monthly,2500,2025-11-15,2025-12-14,expired
+1598,M0109,Luis Aquino,Premium Monthly,2500,2025-12-17,2026-01-16,Expired
+1599,M0109,Luis Aquino,Premium Monthly,2500,2026-01-28,2026-02-27,EXPIRED
+1600,M0109,Luis Aquino,Premium Monthly,2500,2026-02-28,2026-03-27,Expired
+1601,M0110,Aileen Aquino,Premium Monthly,2500,2025-06-02,2025-07-01,Expired
+1602,M0110,Aileen Aquino,Premium Monthly,2500,2025-07-02,2025-08-01,EXPIRED
+1603,M0110,Aileen Aquino,Premium Monthly,2500,2025-08-02,2025-09-01,EXPIRED
+1604,M0110,Aileen Aquino,Premium Monthly,2500,2025-09-02,2025-10-01,expired
+1605,M0110,Aileen Aquino,Premium Monthly,2500,2025-10-02,2025-11-01,EXPIRED
+1606,M0110,Aileen Aquino,Premium Monthly,2500,2025-11-02,2025-12-01,expired
+1607,M0110,Aileen Aquino,Premium Monthly,2500,2025-12-02,2026-01-01,expired
+1608,M0110,Aileen Aquino,Premium Monthly,2500,2026-01-02,2026-02-01,Expired
+1609,M0110,Aileen Aquino,Premium Monthly,2500,2026-02-02,2026-03-01,Expired
+1610,M0110,Aileen Aquino,Premium Monthly,2500,2026-03-02,2026-04-01,EXPIRED
+1611,M0110,Aileen Aquino,Premium Monthly,2500,2026-04-12,2026-05-11,EXPIRED
+1612,M0110,Aileen Aquino,Premium Monthly,2500,2026-05-12,2026-06-11,EXPIRED
+1613,M0110,Aileen Aquino,Premium Monthly,2500,2026-06-12,2026-07-11,EXPIRED
+1614,M0110,Aileen Aquino,Premium Monthly,2500,2026-07-12,2026-08-11,EXPIRED
+1615,M0110,Aileen Aquino,Premium Monthly,2500,2026-08-12,2026-09-11,EXPIRED
+1616,M0110,Aileen Aquino,Premium Monthly,2500,2026-09-18,2026-10-17,expired
+1617,M0110,Aileen Aquino,Premium Monthly,2500,2026-11-02,2026-12-01,Active
+1618,M0111,Rosa Muñoz,Annual,12000,2026-07-22,2027-07-21,ACTIVE
+1619,M0112,Tess Torres,Basic Monthly,1200,2025-06-14,2025-07-13,Expired
+1620,M0112,Tess Torres,Student Monthly,900,2025-07-14,2025-08-13,Expired
+1621,M0112,Tess Torres,Student Monthly,900,2025-08-20,2025-09-19,Expired
+1622,M0112,Tess Torres,Student Monthly,900,2025-09-29,2025-10-28,EXPIRED
+1623,M0112,Tess Torres,Student Monthly,900,2025-10-29,2025-11-28,expired
+1624,M0112,Tess Torres,Student Monthly,900,2025-11-29,2025-12-28,expired
+1625,M0112,Tess Torres,Quarterly,3300,2025-12-29,2026-03-28,Expired
+1626,M0113,Grace Castillo,Student Monthly,900,2025-06-17,2025-07-16,EXPIRED
+1627,M0114,Ivan Flores,Student Monthly,900,2025-12-05,2026-01-04,expired
+1628,M0115,Paul Rivera,Student Monthly,900,2025-06-03,2025-07-02,expired
+1629,M0115,Paul Rivera,Student Monthly,900,2025-07-03,2025-08-02,EXPIRED
+1630,M0115,Paul Rivera,Student Monthly,900,2025-08-11,2025-09-10,expired
+1631,M0115,Paul Rivera,Student Monthly,900,2025-09-22,2025-10-21,EXPIRED
+1632,M0115,Paul Rivera,Student Monthly,900,2025-10-22,2025-11-21,expired
+1633,M0115,Paul Rivera,Student Monthly,900,2025-11-22,2025-12-21,expired
+1634,M0115,Paul Rivera,Student Monthly,900,2025-12-22,2026-01-21,EXPIRED
+1635,M0115,Paul Rivera,Student Monthly,900,2026-01-22,2026-02-21,expired
+1636,M0115,Paul Rivera,Student Monthly,900,2026-02-22,2026-03-21,EXPIRED
+1637,M0115,Paul Rivera,Student Monthly,900,2026-03-22,2026-04-21,Expired
+1638,M0115,Paul Rivera,Student Monthly,900,2026-04-22,2026-05-21,expired
+1639,M0115,Paul Rivera,Student Monthly,900,2026-05-26,2026-06-25,expired
+1640,M0115,Paul Rivera,Annual,12000,2026-06-26,2027-06-25,ACTIVE
+1641,M0116,Noel Muñoz,Basic Monthly,1200,2025-06-09,2025-07-08,Expired
+1642,M0116,Noel Muñoz,Premium Monthly,2500,2025-07-09,2025-08-08,Expired
+1643,M0116,Noel Muñoz,Premium Monthly,2500,2025-08-09,2025-09-08,Expired
+1644,M0116,Noel Muñoz,Premium Monthly,2500,2025-09-09,2025-10-08,EXPIRED
+1645,M0116,Noel Muñoz,Premium Monthly,2500,2025-10-09,2025-11-08,EXPIRED
+1646,M0116,Noel Muñoz,Premium Monthly,2500,2025-11-11,2025-12-10,expired
+1647,M0116,Noel Muñoz,Premium Monthly,2500,2025-12-11,2026-01-10,Expired
+1648,M0116,Noel Muñoz,Premium Monthly,2500,2026-01-11,2026-02-10,Expired
+1649,M0116,Noel Muñoz,Premium Monthly,2500,2026-02-11,2026-03-10,expired
+1650,M0116,Noel Muñoz,Premium Monthly,2500,2026-03-11,2026-04-10,Expired
+1651,M0116,Noel Muñoz,Premium Monthly,2500,2026-04-11,2026-05-10,expired
+1652,M0116,Noel Muñoz,Premium Monthly,2500,2026-05-11,2026-06-10,EXPIRED
+1653,M0116,Noel Muñoz,Premium Monthly,2500,2026-06-26,2026-07-25,expired
+1654,M0116,Noel Muñoz,Premium Monthly,2500,2026-08-08,2026-09-07,expired
+1655,M0116,Noel Muñoz,Premium Monthly,2500,2026-09-08,2026-10-07,Expired
+1656,M0116,Noel Muñoz,Premium Monthly,2500,2026-10-23,2026-11-22,Expired
+1657,M0116,Noel Muñoz,Premium Monthly,2500,2026-11-23,2026-12-22,active
+1658,M0117,Rosa Torres,Student Monthly,900,2026-03-01,2026-03-31,Expired
+1659,M0117,Rosa Torres,Student Monthly,900,2026-04-01,2026-04-30,Expired
+1660,M0117,Rosa Torres,Student Monthly,900,2026-05-01,2026-05-31,expired
+1661,M0117,Rosa Torres,Student Monthly,900,2026-06-01,2026-06-30,expired
+1662,M0117,Rosa Torres,Student Monthly,900,2026-07-04,2026-08-03,expired
+1663,M0118,Sofia Castillo,Quarterly,3300,2025-06-13,2025-09-12,Expired
+1664,M0118,Sofia Castillo,Quarterly,3300,2025-09-13,2025-12-12,expired
+1665,M0119,Mae Bautista,Annual,12000,2026-06-08,2027-06-07,active
+1666,M0120,Miguel Flores,Basic Monthly,1200,2026-02-13,2026-03-12,expired
+1667,M0120,Miguel Flores,Basic Monthly,1200,2026-03-20,2026-04-19,EXPIRED
+1668,M0120,Miguel Flores,Basic Monthly,1200,2026-05-02,2026-06-01,EXPIRED
+1669,M0120,Miguel Flores,Basic Monthly,1200,2026-06-02,2026-07-01,EXPIRED
+1670,M0120,Miguel Flores,Basic Monthly,1200,2026-07-15,2026-08-14,Expired
+1671,M0120,Miguel Flores,Basic Monthly,1200,2026-08-15,2026-09-14,Expired
+1672,M0120,Miguel Flores,Basic Monthly,1200,2026-09-15,2026-10-14,Expired
+1673,M0120,Miguel Flores,Basic Monthly,1200,2026-10-15,2026-11-14,EXPIRED
+1674,M0120,Miguel Flores,Basic Monthly,1200,2026-11-16,2026-12-15,Active
+1675,M0999,Pedro Alonzo,Basic Monthly,1200,2026-10-05,2026-11-04,Expired
+1676,M0998,Lara Quinto,Quarterly,3300,2026-09-12,2026-12-11,Active

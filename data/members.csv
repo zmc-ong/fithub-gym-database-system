@@ -1,0 +1,124 @@
+member_code,full_name,email,phone,birth_date,join_date
+M0001,Carlo Bautista,carlo.bautista1@mail.example,815.836.7891,1987-07-18,2024-07-29
+M0002,Gabriel Peña,gabriel.pena2@mail.example,445-202-2322,2002-10-15,2026-10-02
+M0003,Carlo Ramos,carlo.ramos3@mail.example,211-901-9032,2001-08-21,2024-07-19
+M0004,Paul Lim,paul.lim4@mail.example,5655859414,10/27/1982,05/30/2025
+M0005,Liza Gomez,liza.gomez5@mail.example,4946683308,1980-04-09,07/02/2024
+M0006,Gabriel Ramos,gabriel.ramos6@mail.example,6726322485,02/10/1966,2026-01-25
+M0007,Hannah Domingo,hannah.domingo7@mail.example,(635) 718-9045,11/15/1989,2026-10-17
+M0008,Hannah Flores,hannah.flores8@mail.example,725-730-1415,08/08/1976,2026-05-10
+M0009,Gabriel Dubois,gabriel.dubois9@mail.example,(921) 735-2680,1999-05-10,2024-09-21
+M0010,Tess Mendoza,tess.mendoza10@mail.example,434-324-8484,02/01/1986,2024-10-18
+M0011,Jonas Rivera,jonas.rivera11@mail.example,885-515-9980,1989-06-23,2025-05-29
+M0012,Rafael Rivera,rafael.rivera12@mail.example,407-501-5407,1986-06-26,2026-04-03
+M0013,Maria Muñoz,maria.munoz13@mail.example,568-404-5261,1971-09-22,2026-07-27
+M0014,Chloé Aquino,chloe.aquino14@mail.example,771-879-1550,1987-12-08,10/15/2026
+M0015,Andrés Bautista,andres.bautista15@mail.example,905-933-9440,1985-07-13,2024-07-20
+M0016,Kevin Aquino,kevin.aquino16@mail.example,265-864-5365,03/19/1973,2026-05-21
+M0017,Chloé Villanueva,,349-660-1229,1969-05-03,02/02/2025
+M0018,Paolo Santos,paolo.santos18@mail.example,453.323.1731,03/29/1985,06/19/2024
+M0019,Oscar Navarro,oscar.navarro19@mail.example,205.520.9060,12/27/1994,01/01/2026
+M0020,Zoë Peña,zoe.pena20@mail.example,812.909.9269,1975-01-01,2026-08-26
+M0021,Andrés Reyes,andres.reyes21@mail.example,800.513.9318,09/28/1983,2024-11-23
+M0098,  Oscar Santos ,OSCAR.SANTOS98@MAIL.EXAMPLE,7552948629,1978-06-27,03/28/2025
+M0022,Noel Castillo,noel.castillo22@mail.example,585.214.2738,2001-03-31,10/31/2024
+M0023,Ethan Reyes,ethan.reyes23@mail.example,9882261419,1967-04-22,2025-12-11
+M0024,Rafael Torres,rafael.torres24@mail.example,533-324-9152,09/15/1979,2025-09-13
+M0025,Aileen Domingo,aileen.domingo25@mail.example,805.732.4391,1992-10-01,12/15/2024
+M0026,Patricia Lopez,patricia.lopez26@mail.example,894.927.2138,1980-02-03,07/28/2026
+M0052,  Bea Peña ,BEA.PENA52@MAIL.EXAMPLE,8487326201,1966-09-15,06/27/2025
+M0027,Lea Castillo,lea.castillo27@mail.example,246.863.9925,07/14/1966,2025-02-04
+M0028,Mark Aquino,mark.aquino28@mail.example,928-894-1335,2003-12-10,2025-01-21
+M0029,Zoë Ibáñez,zoe.ibanez29@mail.example,364.877.4047,1988-10-09,03/23/2025
+M0030,Ethan Navarro,ethan.navarro30@mail.example,(592) 512-4067,01/31/1984,04/28/2026
+M0031,Luis Tan,luis.tan31@mail.example,998-625-5713,1976-10-26,2026-08-08
+M0032,Aileen Tan,aileen.tan32@mail.example,322-739-9596,1979-08-13,2026-09-14
+M0033,Trisha Cruz,trisha.cruz33@mail.example,205.295.8440,2003-01-13,03/14/2025
+M0034,Joy Mendoza,joy.mendoza34@mail.example,(560) 360-6762,06/14/1989,2025-01-08
+M0035,Lea Chan,lea.chan35@mail.example,(835) 933-5595,1990-09-04,2025-03-19
+M0036,Lea Morales,lea.morales36@mail.example,7764743172,1990-06-25,03/15/2025
+M0037,Grace Navarro,grace.navarro37@mail.example,308.900.1990,1969-04-29,2026-06-12
+M0038,Luis Gomez,luis.gomez38@mail.example,(718) 521-5534,12/28/2000,2025-01-14
+M0039,Rosa Reyes,rosa.reyes39@mail.example,467.462.2030,01/21/1978,2025-10-06
+M0040,Maria Mendoza,maria.mendoza40@mail.example,215-258-2580,11/14/2003,2025-06-10
+M0041,Isabel Santos,isabel.santos41@mail.example,(902) 774-6739,11/26/1978,2024-09-08
+M0042,Paul Morales,paul.morales42@mail.example,523-822-4532,1985-06-16,2024-03-18
+M0043,Ivan Aquino,ivan.aquino43@mail.example,7138975121,1984-02-12,2024-09-01
+M0044,Ethan Ramos,ethan.ramos44@mail.example,(953) 932-8155,08/22/2001,2025-12-30
+M0045,José Ramos,jose.ramos45@mail.example,9449873004,03/10/1996,11/07/2025
+M0046,Nina Morales,,(755) 550-4234,09/10/1983,2025-10-15
+M0047,Lea Muñoz,lea.munoz47@mail.example,833.325.2937,1997-05-16,2024-08-18
+M0048,Ana Garcia,ana.garcia48@mail.example,2296343069,1988-06-11,2025-12-26
+M0049,Luis Mendoza,luis.mendoza49@mail.example,995.631.4597,03/26/1982,2026-02-11
+M0050,Zoë Tan,zoe.tan50@mail.example,461-351-4739,05/10/1989,02/28/2024
+M0051,José Santos,jose.santos51@mail.example,470-522-3271,1977-06-02,09/07/2026
+M0052,Bea Peña,bea.pena52@mail.example,8487326201,1966-09-15,06/27/2025
+M0053,Mark Chan,mark.chan53@mail.example,681.259.4634,2002-09-17,2024-01-24
+M0054,Rafael Garcia,rafael.garcia54@mail.example,4387755518,06/06/1998,2026-03-28
+M0055,Joy Lim,joy.lim55@mail.example,852-668-9991,1981-10-23,2026-01-05
+M0056,Jonas Chan,jonas.chan56@mail.example,362.843.7726,01/17/1991,10/01/2025
+M0057,Renée Torres,renee.torres57@mail.example,238-854-3827,1965-03-29,12/26/2025
+M0058,Paolo Ramos,paolo.ramos58@mail.example,931.957.2650,1981-09-21,06/26/2025
+M0059,José Peña,jose.pena59@mail.example,(602) 589-9830,1974-09-28,2025-09-20
+M0060,Mae Ibáñez,mae.ibanez60@mail.example,(287) 345-7376,1994-09-08,2024-11-19
+M0061,Joy Peña,joy.pena61@mail.example,(955) 806-4109,1976-09-23,09/27/2025
+M0062,Miguel Ramos,miguel.ramos62@mail.example,3375974091,04/01/1978,2025-08-07
+M0063,Maria Lopez,maria.lopez63@mail.example,564-990-9804,1994-01-22,2026-09-10
+M0064,Miguel Gomez,miguel.gomez64@mail.example,522.752.3371,1988-02-27,2024-03-01
+M0065,Miguel Santos,miguel.santos65@mail.example,(583) 265-7029,2004-10-18,2024-08-26
+M0066,Nina Lim,nina.lim66@mail.example,329.308.6345,11/14/1988,2024-11-11
+M0067,Chloé Cruz,chloe.cruz67@mail.example,468-831-5939,2004-03-16,2024-05-29
+M0068,Carlo Villanueva,carlo.villanueva68@mail.example,(768) 731-5047,1986-04-13,2026-10-18
+M0069,Luis Chan,luis.chan69@mail.example,2842702439,07/28/2001,2026-07-22
+M0070,Chloé Morales,chloe.morales70@mail.example,372.532.8087,12/31/1978,2025-06-27
+M0071,Rafael Peña,rafael.pena71@mail.example,612-521-3895,11/18/1979,2025-10-22
+M0072,Daniel Aquino,daniel.aquino72@mail.example,6198047252,1974-11-17,12/14/2025
+M0073,Sofia Garcia,sofia.garcia73@mail.example,474-536-2930,1984-10-24,2024-09-18
+M0074,Paul Navarro,paul.navarro74@mail.example,3487585393,2002-09-25,06/29/2026
+M0075,Ramon Bautista,ramon.bautista75@mail.example,5007888504,06/09/1971,2024-09-09
+M0076,Hannah Castillo,hannah.castillo76@mail.example,544-297-9104,1965-12-22,11/05/2025
+M0077,Oscar Flores,oscar.flores77@mail.example,8635381983,1974-06-02,2026-05-19
+M0078,Hannah Gomez,hannah.gomez78@mail.example,7729185131,1972-10-04,2024-01-22
+M0079,Zoë Bautista,zoe.bautista79@mail.example,694-546-1192,12/21/1990,2026-04-29
+M0080,Ana Morales,ana.morales80@mail.example,5342184427,1974-11-12,09/04/2024
+M0081,Aileen Flores,aileen.flores81@mail.example,(769) 909-4074,1977-06-03,2026-01-26
+M0082,Oscar Morales,oscar.morales82@mail.example,537.424.8593,1965-07-06,2024-07-14
+M0083,Sofia Lopez,,2867817832,1995-03-13,2024-12-15
+M0084,Mae Chan,mae.chan84@mail.example,(228) 477-7873,06/05/1991,2024-09-29
+M0085,Ana Tan,ana.tan85@mail.example,873-878-6591,1989-09-07,2025-04-18
+M0086,Joy Villanueva,joy.villanueva86@mail.example,7005345097,1979-04-05,2026-09-09
+M0087,Ana Ibáñez,ana.ibanez87@mail.example,(692) 574-5159,1986-12-25,2024-09-29
+M0088,Aileen Lim,aileen.lim88@mail.example,511-423-1887,1981-06-27,2025-07-14
+M0089,Noel Reyes,noel.reyes89@mail.example,831-292-9349,07/24/1997,2025-09-03
+M0090,Mae Lopez,mae.lopez90@mail.example,8765476899,1979-08-02,2026-09-28
+M0091,Bea Reyes,bea.reyes91@mail.example,7407337272,1990-03-19,2024-12-23
+M0092,Grace Lopez,grace.lopez92@mail.example,446-414-8028,1974-08-21,2024-02-29
+M0093,Rafael Flores,rafael.flores93@mail.example,9949339004,1970-09-04,2025-03-08
+M0094,Paul Villanueva,paul.villanueva94@mail.example,355.821.3508,1994-03-13,2026-03-13
+M0095,Renée Garcia,renee.garcia95@mail.example,(487) 506-3932,2000-10-07,05/05/2024
+M0096,Zoë Navarro,zoe.navarro96@mail.example,668.372.4056,1989-03-28,2025-12-31
+M0097,Mark Morales,mark.morales97@mail.example,856-837-9023,1973-04-30,2024-11-11
+M0098,Oscar Santos,oscar.santos98@mail.example,7552948629,1978-06-27,03/28/2025
+M0099,Noel Garcia,noel.garcia99@mail.example,(682) 207-1953,1979-07-23,2024-10-25
+M0100,Grace Villanueva,grace.villanueva100@mail.example,9742283683,1991-04-16,2025-06-10
+M0101,Rafael Lim,rafael.lim101@mail.example,879-643-4267,12/27/2003,07/03/2024
+M0102,Miguel Dubois,miguel.dubois102@mail.example,581.362.9779,1975-01-29,2026-10-09
+M0103,Patricia Gomez,patricia.gomez103@mail.example,9214146057,1983-12-26,07/29/2026
+M0104,Victor Peña,victor.pena104@mail.example,(416) 956-4202,1992-03-18,2026-09-13
+M0105,Carlo Morales,carlo.morales105@mail.example,317.376.4335,1968-07-15,2025-12-25
+M0106,Patricia Lim,patricia.lim106@mail.example,863.849.5402,03/12/1984,2024-03-03
+M0007,  Hannah Domingo ,HANNAH.DOMINGO7@MAIL.EXAMPLE,(635) 718-9045,11/15/1989,2026-10-17
+M0107,Andrés Gomez,andres.gomez107@mail.example,(688) 733-8539,1981-05-20,2026-03-26
+M0108,Trisha Villanueva,trisha.villanueva108@mail.example,(347) 773-4646,1986-11-25,2024-10-09
+M0109,Luis Aquino,luis.aquino109@mail.example,9734602291,12/06/1981,04/08/2024
+M0110,Aileen Aquino,,5032382319,1980-07-08,07/20/2024
+M0111,Rosa Muñoz,rosa.munoz111@mail.example,(595) 860-8486,1968-02-25,2026-07-15
+M0112,Tess Torres,tess.torres112@mail.example,526.337.1435,1989-04-05,2024-02-14
+M0113,Grace Castillo,grace.castillo113@mail.example,2182472165,1969-02-14,2024-12-10
+M0114,Ivan Flores,ivan.flores114@mail.example,514.682.4965,1970-05-15,11/16/2025
+M0115,Paul Rivera,paul.rivera115@mail.example,444-726-6121,1986-01-09,2025-05-11
+M0116,Noel Muñoz,noel.munoz116@mail.example,649.393.2863,1986-12-08,05/25/2025
+M0117,Rosa Torres,rosa.torres117@mail.example,742-216-9174,06/29/1991,02/20/2026
+M0118,Sofia Castillo,sofia.castillo118@mail.example,343-501-4949,1997-10-04,2024-03-10
+M0119,Mae Bautista,mae.bautista119@mail.example,(561) 816-9519,1976-12-28,2026-06-03
+M0120,Miguel Flores,miguel.flores120@mail.example,800.277.3786,1970-06-25,2026-01-24
