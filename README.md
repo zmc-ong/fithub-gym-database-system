@@ -3,8 +3,8 @@
 A normalized MySQL 8.0 database and front-desk CLI application built to replace FitHub Gym's legacy spreadsheets. The system enforces data integrity at the database layer using constraints, views, stored procedures, triggers, and role-based user permissions, paired with a Python front-desk client for checking class schedules, booking members, and viewing member history.
 
 **Section:** CS321-2  
-**Author:** Zophie Ong
-**Reference Date:** November 30, 2026
+**Author:** Zophie Ong  
+**Reference Date:** November 30, 2026  
 
 ---
 
@@ -127,7 +127,7 @@ fithub-db/
 
 ## Demo video
 
-[ADD LINK HERE]
+[Link](https://youtu.be/_qZCAP-V3s8)
 
 ---
 
